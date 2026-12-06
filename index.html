@@ -1,4 +1,5 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
+<html lang="en">
 <head>
 
 <meta charset="UTF-8">
@@ -9,7 +10,7 @@
 <link href="css/reset.css" type="text/css" rel="stylesheet">
 <link href="css/style.css" type="text/css" rel="stylesheet">
 <link href="css/lightbox.css" rel="stylesheet">
-<link href='https://fonts.googleapis.com/css?family=Open+Sans|Baumans' type='text/css'rel='stylesheet' >
+<link href="https://fonts.googleapis.com/css?family=Open+Sans|Baumans" type="text/css" rel="stylesheet">
 
 </head>
 
@@ -39,7 +40,7 @@
 <section class="container">
 
 
-	<h2 class ="hidden"> Lorem Ipsum
+	<h2 class="hidden"> Lorem Ipsum
 	</h2>
 
 	<article id="slider_content1">
@@ -78,7 +79,7 @@
 	<p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit?</p>
 	<div class="search">
 		<form action="#">
-			<input type="text" name="sitesearch" value="Enter a word..."/>
+			<input type="text" name="sitesearch" value="Enter a word..." aria-label="Search term"/>
 			<input type="submit" name="start_search" class="button" value="Search"/>
 		</form>
 	</div>
@@ -268,17 +269,7 @@
 <script src="js/prefixfree.min.js"></script>
 <script src="js/jquery.slides.min.js"></script>
 <script src="js/lightbox.js"></script>
-<script>
-    $(function(){
-      $("#slides").slidesjs({
-        width: 900,
-        height: 500,
-        navigation: { active: false},
-        pagination: { active: false},
-        play: { active: false}
-      });
-    });
- </script>
+<script src="js/main.js"></script>
 
 </body>
 
