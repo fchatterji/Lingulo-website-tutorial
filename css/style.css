@@ -3,7 +3,7 @@
 body {
     border-top: 5px solid #e56038;
     font-family: 'Open Sans',sans-serif;
-    color: #333333;
+    color: #333;
     background: #ebe8de;
 }
 
@@ -18,13 +18,13 @@ input {
     background: #ebe8de;
 }
 
-input[type=submit] {
+input[type="submit"] {
     width: auto;
     padding: 5px 18px;
     text-shadow: none;
     line-height: 25px;
     color: #fff;
-    background: #333333;
+    background: #333;
     box-shadow: none;
     cursor: pointer;
 }
@@ -65,13 +65,13 @@ figcaption strong {
 header {
     position: relative;
     width: auto;
-    margin: 0 auto 50px auto;
+    margin: 0 auto 50px;
     max-width: 900px;
 }
 
 header h1 {
-    margin: 35px 0 0 0;
-    font-family: 'Baumans',cursive;
+    margin: 35px 0 0;
+    font-family: Baumans,cursive;
     font-size: 55px;
     color: #e56038;
 }
@@ -116,7 +116,6 @@ nav ul li a:hover {
     width: auto;
     height: 400px;
     position: relative;
-
     margin-bottom: 0;
 
 }
@@ -155,14 +154,14 @@ color:#EBE8DE;
 font-size:25px;
 font-weight:bold;
 margin-bottom:10px;
-background-color:#333333;
+background-color:#333;
 padding:10px 15px;
-border-radius: 15px 0 15px 0;
+border-radius: 15px 0;
 display:inline-block;}
 
 #slider_content1 p, #slider_content2 p, #slider_content3 p
 {
-margin:0 0 30px 0;
+margin:0 0 30px;
 color:#4a463b;
 background-color:#EBE8DE;
 padding:10px 15px;
@@ -172,14 +171,13 @@ border-radius: 5px;}
 {
         padding:7px 14px;
         border: 1px solid #c3532e;
-        background-image: linear-gradient(bottom, #E56038 0%, #ff8c66 100%);
         background-image: linear-gradient(to bottom, #ff8c66 0%, #E56038 100%);
         background-color: #eb653c;
         color: #EBE8DE;
-        text-shadow: 1px 1px 0px #ff8155;
+        text-shadow: 1px 1px 0 #ff8155;
         text-decoration:none;
         border-radius:5px;
-        box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.3);
+        box-shadow: 1px 1px 2px 1px rgb(0 0 0 / 30%);
         transition: all 0.5s ease;
 }
 
@@ -230,7 +228,7 @@ margin-right:-480px;}
 width:auto;
 max-width:900px;
 margin:0 auto;
-padding:70px 0 45px 0;}
+padding:70px 0 45px;}
 
 #boxcontent article
 {
@@ -337,8 +335,9 @@ width:350px;}
 
 @keyframes rocket {
     0% {
-        left:0px; top:0px;
+        left:0; top:0;
     }
+
     100% {opacity: 0;
         left: 50px; top:-50px;
     }
@@ -359,16 +358,19 @@ width:350px;}
 
 @keyframes clock {
     0% {
-        left:0px; 
+        left:0; 
     }
+
     33% {
         left: 5px; 
     }
+
     66% {
         left: -5px; 
     }
+
     100% {
-        left: 0px; 
+        left: 0; 
     }
 }
 
@@ -394,7 +396,7 @@ position:relative;
 clear:both;
 width:auto;
 height:350px;
-background:#333333;}
+background:#333;}
 
 footer .wrapper
 {
@@ -418,7 +420,7 @@ footer .wrapper .column.midlist ul li
 width:auto;
 padding:0 0 10px 25px;
 margin-bottom:10px;
-border-bottom: 1px solid #444444;}
+border-bottom: 1px solid #444;}
 
 footer .wrapper .column.midlist ul li a:hover
 {
@@ -438,14 +440,14 @@ footer .wrapper .column.rightlist ul li a img
 {
 transition: border .25s ease;
 float:left;
-border:3px solid #444444;}
+border:3px solid #444;}
 
 footer .wrapper .column h4
 {
 font-size: 16px;
 color: #fff;
-border-bottom: 1px solid #444444;
-padding: 0 0 10px 0;
+border-bottom: 1px solid #444;
+padding: 0 0 10px;
 margin-bottom: 10px;}
 
 
@@ -508,7 +510,7 @@ clear:both;}
 .hidden
 {
 position:absolute;
-clip: rect(1px 1px 1px 1px); /* IE6 & 7 */
+/* stylelint-disable-next-line property-no-deprecated -- keeps the original visually-hidden technique */
 clip: rect(1px, 1px, 1px, 1px);
 }
 
@@ -517,7 +519,6 @@ clip: rect(1px, 1px, 1px, 1px);
 
 @media (max-width: 1215px)
 {
-
 #slider_content1, #slider_content2, #slider_content3
 {
 width:auto;
@@ -544,11 +545,10 @@ display: none;
 
 @media (max-width: 915px)
 {
-
 #boxcontent article
 {
 float: none;
-margin: 30px auto 0 auto;
+margin: 30px auto 0;
 width: 60%;
 }
 
@@ -593,7 +593,7 @@ margin-top: 25px;
 {
 float:none;
 max-width: 500px;
-margin: 50px auto 0 auto;
+margin: 50px auto 0;
 }
 
 .column2 .row
@@ -614,7 +614,6 @@ width: 230px;
 
 @media (max-width: 765px)
 {
-
 .container
 {
 display: none;
@@ -627,10 +626,7 @@ height:120px;
 
 header nav
 {
-right: auto;
-bottom: auto;
-left: 50%;
-top:100px;
+inset: 100px auto auto 50%;
 margin-left: -184px;
 }
 
@@ -644,7 +640,7 @@ height:100px;
 text-align:center;
 position:static;
 margin: 0 auto;
-padding:15px 0 7px 0;
+padding:15px 0 7px;
 }
 
 #spacer .search
@@ -684,8 +680,6 @@ display:none;
 
 @media (max-width: 500px)
 {
-
-
 #four_columns
 {
 width: 250px;
