@@ -50,7 +50,7 @@ npm.cmd run check:external  # fetches CDN/font URLs and checks the jQuery SRI ha
 npm.cmd run format          # Prettier --write
 ```
 
-Tests check that every local `src`/`href`/`url()` points to an existing file, that local paths use forward slashes, that external assets are https, version-pinned and (for scripts) carry an SRI hash, and that every image in `img/` and `images/` is used. Lint and format cover only the project's own files; vendored libraries are ignored. CI (`.github/workflows/ci.yml`) runs install, lint, test and the external URL check on pushes and PRs to `master`. Node version: `.nvmrc` (26).
+Tests check that every local `src`/`href`/`url()` points to an existing file, that local paths use forward slashes, that external assets are https, version-pinned and (for scripts) carry an SRI hash, and that every image in `img/` and `images/` is used. Lint and format cover only the project's own files; vendored libraries are ignored. CI (`.github/workflows/ci.yml`) runs install, lint, test and the external URL check on pushes and PRs to `main`. Node version: `.nvmrc` (26).
 
 ## Notes
 

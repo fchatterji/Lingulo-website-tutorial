@@ -30,4 +30,4 @@ Archived static one-page site (HTML, CSS, jQuery 1.12.4 + SlidesJS + Lightbox2) 
 - Keep the look and the text identical. Cleanups must not change the rendered page.
 - Pin external assets to a version over https with an SRI hash.
 - The images in `img/` come from the tutorial: don't present them as the user's own work.
-- Default branch is `master`. Commit on it and push. No force-push.
+- Default branch is `main`. Commit on it and push. No force-push.
