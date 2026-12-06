@@ -1,0 +1,10 @@
+node_modules/
+package-lock.json
+img/
+images/
+css/lightbox.css
+css/reset.css
+js/jquery.slides.min.js
+js/lightbox.js
+js/modernizr-custom.js
+js/prefixfree.min.js
