@@ -2,7 +2,10 @@ import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+export const root = path.resolve(
+  path.dirname(fileURLToPath(import.meta.url)),
+  "..",
+);
 
 export const read = (relPath) => readFileSync(path.join(root, relPath), "utf8");
 
@@ -14,7 +17,12 @@ export function htmlRefs() {
   const refs = [];
   for (const tag of html.matchAll(/<(\w+)\b[^>]*>/g)) {
     for (const attr of tag[0].matchAll(/\b(src|href)="([^"]*)"/g)) {
-      refs.push({ tag: tag[1].toLowerCase(), attr: attr[1], url: attr[2], tagText: tag[0] });
+      refs.push({
+        tag: tag[1].toLowerCase(),
+        attr: attr[1],
+        url: attr[2],
+        tagText: tag[0],
+      });
     }
   }
   return refs;
@@ -34,4 +42,5 @@ export function cssRefs() {
 
 export const localHtmlRefs = () => htmlRefs().filter((r) => isLocal(r.url));
 export const localCssRefs = () => cssRefs().filter((r) => isLocal(r.url));
-export const externalHtmlRefs = () => htmlRefs().filter((r) => /^https?:/i.test(r.url));
+export const externalHtmlRefs = () =>
+  htmlRefs().filter((r) => /^https?:/i.test(r.url));
